@@ -1,16 +1,30 @@
+# DB Dump (archived / end-of-life)
+
+> **This repository is an archive of the free `swishdigital/db-dump` plugin through v5.0.0.**
+>
+> It is **end-of-life**: no new releases, Craft 6 support, or feature work will land here.
+>
+> Active development continues in [`helloswish/craft-db-dump`](https://github.com/helloswish/craft-db-dump) as a commercial Plugin Store product (`helloswish/craft-db-dump`).
+
+Existing installs may keep using `swishdigital/db-dump` **5.x** indefinitely.
+
+```bash
+composer require swishdigital/db-dump:^5.0.0
+php craft plugin/install db-dump
+```
+
+---
+
 # DB Dump plugin for Craft CMS 4.x/5.x
 
 A simple way to perform database backups in Craft CMS 4/5.
 
 This version of Dump was ported from the original [Craft 2 version](https://github.com/putyourlightson/craft-dump) with permission by [Ben Croker](https://github.com/putyourlightson).
 
-
 ## Requirements
 This plugin requires Craft CMS 4.0.0-alpha or later, or Craft CMS 5.x or later.
 
 ## Installation
-
-To install the plugin, follow these instructions:
 
 ### Automated Installation
 
@@ -63,10 +77,6 @@ or
 
 	curl -s -o /dev/null "http://aamgi.loc/actions/db-dump?key=12345678"
 
-## DB Dump Roadmap
+## License
 
-Some things to do, and ideas for potential features:
-
-* Nothing at this time
-
-Brought to you by [Swish Digital](https://swishdigital.co)
+MIT — Brought to you by [Swish Digital](https://helloswish.com)
