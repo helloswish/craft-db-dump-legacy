@@ -4,7 +4,7 @@
 >
 > It is **end-of-life**: no new releases, Craft 6 support, or feature work will land here.
 >
-> Active development continues in [`helloswish/craft-db-dump`](https://github.com/helloswish/craft-db-dump) as a commercial Plugin Store product (`helloswish/craft-db-dump`).
+> Active development continues in [`helloswish/craft-db-dump`](https://github.com/helloswish/craft-db-dump) as a free Plugin Store plugin (`helloswish/craft-db-dump`).
 
 Existing installs may keep using `swishdigital/db-dump` **5.x** indefinitely.
 
